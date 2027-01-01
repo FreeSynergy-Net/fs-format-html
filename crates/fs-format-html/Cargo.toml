@@ -1,0 +1,23 @@
+[package]
+name = "fs-format-html"
+description = "The html format: the element <fs-object target=... mode=...> gives the one Command"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+readme = "README.md"
+
+[dependencies]
+fs-core-command.workspace = true
+fs-core-format.workspace = true
+fs-format-target.workspace = true
+
+[dev-dependencies]
+fs-format-command-line.workspace = true
+fs-format-commonmark-links.workspace = true
+
+[lints]
+workspace = true
